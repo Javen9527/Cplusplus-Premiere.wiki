@@ -1,7 +1,7 @@
 //整理C++ Primer中重要的知识点
 
 ```diff
-+ green color text
++ 发发发green color text
 - red color text
 ```
 
