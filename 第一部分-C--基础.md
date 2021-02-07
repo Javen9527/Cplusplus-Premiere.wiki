@@ -1,9 +1,9 @@
 //整理C++ Primer中重要的知识点
 
-```diff
+
 + 发发发
 - red color text
-```
+
 
 
 ### <font color=#FF0000>  一、第一章</font> 
