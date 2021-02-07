@@ -1,5 +1,11 @@
 //整理C++ Primer中重要的知识点
 
+```diff
++ green color text
+- red color text
+```
+
+
 ### <font color=#FF0000>  一、第一章</font> 
 
 * p5. cerr/clog:写到cerr的数据是不缓冲的，写到clog的数据是被缓冲的
